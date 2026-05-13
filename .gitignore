@@ -1,0 +1,7 @@
+
+*.tif
+*.dat
+*.hdr
+*.zip
+*.enp
+__pycache__/

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RegionsOfInterest version="1.0">
+  <Region name="Thresh (training.tif)" color="0,255,0">
+    <ThresholdDef>
+      <ImageFilename>C:\Users\Mikhail Gerges\Desktop\remote sensing\project\LC08_L1TP_177039_20241027_20241104_02_T1\New folder (2)\training.tif</ImageFilename>
+      <DataName>training.tif</DataName>
+      <Interleave>BSQ</Interleave>
+      <Band>7</Band>
+      <MinValue>0.30000000</MinValue>
+      <MaxValue>1.00000000</MaxValue>
+    </ThresholdDef>
+  </Region>
+  <Region name="Thresh (training.tif)_1" color="255,0,0">
+    <ThresholdDef>
+      <ImageFilename>C:\Users\Mikhail Gerges\Desktop\remote sensing\project\LC08_L1TP_177039_20241027_20241104_02_T1\New folder (2)\training.tif</ImageFilename>
+      <DataName>training.tif</DataName>
+      <Interleave>BSQ</Interleave>
+      <Band>8</Band>
+      <MinValue>0.10000000</MinValue>
+      <MaxValue>0.60000000</MaxValue>
+    </ThresholdDef>
+  </Region>
+  <Region name="Thresh (training.tif)_2" color="0,0,255">
+    <ThresholdDef>
+      <ImageFilename>C:\Users\Mikhail Gerges\Desktop\remote sensing\project\LC08_L1TP_177039_20241027_20241104_02_T1\New folder (2)\training.tif</ImageFilename>
+      <DataName>training.tif</DataName>
+      <Interleave>BSQ</Interleave>
+      <Band>9</Band>
+      <MinValue>0.10000000</MinValue>
+      <MaxValue>1.00000000</MaxValue>
+    </ThresholdDef>
+  </Region>
+</RegionsOfInterest>
